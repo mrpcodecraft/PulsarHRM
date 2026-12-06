@@ -3,6 +3,11 @@ node_modules/
 .pnp
 .pnp.js
 
+# lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
 # Python / environment & caches
 .venv/
 venv/
